@@ -1,0 +1,74 @@
+[
+  {
+    "alias": "R01",
+    "initial": "L",
+    "style": "C",
+    "mode": "state"
+  },
+  {
+    "alias": "R02",
+    "initial": "H",
+    "style": "C",
+    "mode": "state"
+  },
+  {
+    "alias": "R03",
+    "initial": "H",
+    "style": "B",
+    "mode": "state"
+  },
+  {
+    "alias": "R04",
+    "initial": "H",
+    "style": "A",
+    "mode": "feedback"
+  },
+  {
+    "alias": "R05",
+    "initial": "L",
+    "style": "A",
+    "mode": "feedback"
+  },
+  {
+    "alias": "R06",
+    "initial": "L",
+    "style": "B",
+    "mode": "state"
+  },
+  {
+    "alias": "R07",
+    "initial": "H",
+    "style": "C",
+    "mode": "feedback"
+  },
+  {
+    "alias": "R08",
+    "initial": "H",
+    "style": "B",
+    "mode": "feedback"
+  },
+  {
+    "alias": "R09",
+    "initial": "H",
+    "style": "A",
+    "mode": "state"
+  },
+  {
+    "alias": "R10",
+    "initial": "L",
+    "style": "A",
+    "mode": "state"
+  },
+  {
+    "alias": "R11",
+    "initial": "L",
+    "style": "B",
+    "mode": "feedback"
+  },
+  {
+    "alias": "R12",
+    "initial": "L",
+    "style": "C",
+    "mode": "feedback"
+  }
+]

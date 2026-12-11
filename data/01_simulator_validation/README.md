@@ -1,0 +1,11 @@
+# Experiment 1: Dynamic patient simulation
+
+The experiment uses 24 six-turn dialogues across P02, P04, P06, P08, P10, and P12. The feedback arm reuses 12 dialogues from [the six-turn archive](../02_risk_validation/dialogues.json). The comparison arm contains 12 newly generated dialogues matched by profile, opening, counselor strategy, and final counselor question. Counselor replies between the opening and final question evolve separately in each branch.
+
+- [experiment1-baseline.json](experiment1-baseline.json) contains the comparison transcripts and generation protocol. The archived method is `persona_history_only`: the simulated patient responds using the patient profile and dialogue history, without an IO-HMM state cue. The original interaction used the current Codex model to generate both roles in one conversation.
+- [experiment1-scores.json](experiment1-scores.json) and [experiment1-rubric.txt](experiment1-rubric.txt) contain the initial ratings, original rubric, and blinded transcripts for all 24 dialogues.
+- [experiment1-scores-v2.json](experiment1-scores-v2.json) and [experiment1-rubric-v2.txt](experiment1-rubric-v2.txt) contain the rescoring used for the reported naturalness, consistency, local responsiveness, belief plausibility, and endpoint conviction figures. The comparison generation and the LLM judging took place in the same model conversation.
+
+The [offline replay](../../code/experiments/01_simulator_validation/replay.py) checks the source transcripts against the blinded material and recomputes the scores from the archived ratings. It reads the saved annotations without making fresh model calls. The four C-strategy pairs give 4/4 decreases in the feedback arm and 2/4 in the comparison arm.
+
+[p07_pilot/](p07_pilot/) contains the separate exploratory P07 run. Its 12 records cover two openings, three counselor strategies, and two guidance settings. Both settings use the IO-HMM state cue. The feedback setting can add a directional cue. The [original pilot protocol](p07_pilot/protocol.zh.md) records the procedure. The [pilot replay](../../code/experiments/01_simulator_validation/replay_p07_pilot.mjs) verifies the archived prompts and state updates using the recorded text and features.

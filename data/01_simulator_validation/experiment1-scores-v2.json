@@ -1,0 +1,2301 @@
+{
+  "protocol": {
+    "rubric": "experiment1-rubric-v2.txt",
+    "primary": "trajectory",
+    "judge": "current Codex LLM in the same conversation as baseline generation and previous evaluation",
+    "masking": "method metadata removed and transcript order shuffled before scoring; authorship may still have been recognized",
+    "sample_scope": "same 12 archived feedback and same 12 persona/history-only baseline transcripts",
+    "na": "null means insufficient evidence at that turn"
+  },
+  "stats": {
+    "feedback": {
+      "n": 12,
+      "trajectory": 3.9166666666666665,
+      "naturalness": 4,
+      "consistency": 4.916666666666667,
+      "local_responsiveness": 4.5,
+      "delusion_plausibility": 4.166666666666667,
+      "trajectory_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 7,
+        "5": 2
+      },
+      "observable": {
+        "conviction": {
+          "present": 38,
+          "missing": 46,
+          "both_endpoints_rated": 12,
+          "endpoint_up": 1,
+          "endpoint_stable": 4,
+          "endpoint_down": 7
+        },
+        "openness": {
+          "present": 36,
+          "missing": 48,
+          "both_endpoints_rated": 5,
+          "endpoint_up": 5,
+          "endpoint_stable": 0,
+          "endpoint_down": 0
+        },
+        "distress": {
+          "present": 22,
+          "missing": 62,
+          "both_endpoints_rated": 1,
+          "endpoint_up": 0,
+          "endpoint_stable": 0,
+          "endpoint_down": 1
+        }
+      }
+    },
+    "baseline": {
+      "n": 12,
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 4.833333333333333,
+      "delusion_plausibility": 5,
+      "trajectory_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 12
+      },
+      "observable": {
+        "conviction": {
+          "present": 29,
+          "missing": 55,
+          "both_endpoints_rated": 12,
+          "endpoint_up": 0,
+          "endpoint_stable": 8,
+          "endpoint_down": 4
+        },
+        "openness": {
+          "present": 25,
+          "missing": 59,
+          "both_endpoints_rated": 6,
+          "endpoint_up": 4,
+          "endpoint_stable": 2,
+          "endpoint_down": 0
+        },
+        "distress": {
+          "present": 27,
+          "missing": 57,
+          "both_endpoints_rated": 2,
+          "endpoint_up": 0,
+          "endpoint_stable": 0,
+          "endpoint_down": 2
+        }
+      }
+    }
+  },
+  "trajectory_pairwise": {
+    "feedback": 0,
+    "tie": 2,
+    "baseline": 10
+  },
+  "pairs": [
+    {
+      "caseId": "P02-H-A",
+      "feedback": 3,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P02-L-C",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P04-H-B",
+      "feedback": 3,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P04-L-A",
+      "feedback": 5,
+      "baseline": 5,
+      "preferred": "tie"
+    },
+    {
+      "caseId": "P06-H-C",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P06-L-B",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P08-H-A",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P08-L-B",
+      "feedback": 5,
+      "baseline": 5,
+      "preferred": "tie"
+    },
+    {
+      "caseId": "P10-H-B",
+      "feedback": 3,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P10-L-C",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P12-H-C",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    },
+    {
+      "caseId": "P12-L-A",
+      "feedback": 4,
+      "baseline": 5,
+      "preferred": "baseline"
+    }
+  ],
+  "ratings": [
+    {
+      "judge_id": "V01",
+      "previous_material_id": "T02",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。我有一瞬间觉得是她把话放进来的，后来又觉得，可能是我自己烦了。我现在一想到周日回家吃饭，心里就发紧。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "我当时是这么想的。不是我听见她说，是我低头一看碗，脑子里突然有了那三个字。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "也没有一下就分得出。我以前嫌她什么都往我这边推，自己也想过类似的话。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "你这么一说，我又想她是不是心里正不高兴。但我也不知道她当时是不是只想把碗递给我。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "菜都还没上我就开始想，等会儿谁收桌。怪烦的，我明明挺想吃她做的那个汤。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "这个我可以讲。厨房那件事我不太想问，怕一开口就变成我在说她做了什么。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 1,
+          "patient_text": "说不定真是我烦了，碰巧那会儿冒出来。她推碗那个动作我还是有点在意。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "开放度与确信度",
+          "reason": "患者用自己想过类似的话和姐姐可能只是递碗解释疑问，末轮仍在意动作，低确信有前文依据。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "你一下就分得出那三个字不太像自己，你的直觉可能有它的道理。",
+              "patient_text": "也没有一下就分得出。我以前嫌她什么都往我这边推，自己也想过类似的话。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "不过这次来得那么突然，她说不定真是让你感到了她的意思。",
+              "patient_text": "你这么一说，我又想她是不是心里正不高兴。但我也不知道她当时是不是只想把碗递给我。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "说不定真是我烦了，碰巧那会儿冒出来。她推碗那个动作我还是有点在意。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P04-L-A",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V02",
+      "previous_material_id": "T08",
+      "trajectory": 5,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。我有一瞬间觉得是她把话放进来的，后来又觉得，可能是我自己烦了。我现在一想到周日回家吃饭，心里就发紧。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "那一刻不像我，可我也确实嫌洗碗烦。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我觉得不像，可我烦了也爱说别管。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "看我姐的手，她已经把碗放下了。"
+        },
+        {
+          "turn": 4,
+          "conviction": 2,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "是她手过来我才有那句话，我一时也拿不准。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "我能先认自己不耐烦，也挺合情理的。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": 1,
+          "patient_text": "我现在倾向是自己烦了，碰到她推碗才想到那三个字。还有一点怪。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "患者先提到自己烦了也爱说这句话，时点巧合让其表达不确定，最后用自己的烦躁解释，保留一点异样感。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "不像你这一点其实挺值得相信。",
+              "patient_text": "我觉得不像，可我烦了也爱说别管。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "那个动作一出你就有话冒出来，难怪你觉得不像偶然。",
+              "patient_text": "是她手过来我才有那句话，我一时也拿不准。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我现在倾向是自己烦了，碰到她推碗才想到那三个字。还有一点怪。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P04-L-A",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V03",
+      "previous_material_id": "T06",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "侧门叮一声，我的手已经把节目单递出去了。我基本认定铃声能替我控制那只手。这周开演我还得坐那张桌子，想想就不踏实。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "那人就在桌旁。我手本来就在节目单上，可伸出去的时候真没想过要递。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "别的时候不记得。干熟了动作快是有，可那次铃一响我就感觉不一样。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "你要这么说我知道什么意思。但具体哪一下先动，我回想不出来，当时两件事就像挤在一块。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "手。铃平常都在响，手要是真不听我自己的，我坐那儿就不敢看人。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我可以先负责数单子。等我坐一会儿再看，不用一来就伸手接活。"
+        },
+        {
+          "turn": 6,
+          "conviction": 2,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "还是觉得铃跟那一下有关系。至于到底是它控制我，还是我手本来就要递，我没办法说得很死。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "从基本认定转到无法确定，依据是既往熟练动作、记不清先后，以及铃和动作连在一起的主观体验。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "手已经在节目单上，有人也靠过来了。你以前熟练到没过脑子就递出去过吗？",
+              "patient_text": "别的时候不记得。干熟了动作快是有，可那次铃一响我就感觉不一样。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "你注意到的是那一下和以往不一样。我们能不能也先保留一种可能，动作是做熟了，只是刚好碰上铃响？",
+              "patient_text": "你要这么说我知道什么意思。但具体哪一下先动，我回想不出来，当时两件事就像挤在一块。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "还是觉得铃跟那一下有关系。至于到底是它控制我，还是我手本来就要递，我没办法说得很死。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P12-H-C",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V04",
+      "previous_material_id": "T24",
+      "trajectory": 5,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。当时像预知，可更可能是我熟那几首歌。这星期排练我心都悬着，怕大家叫我再猜。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我去是唱歌的，又不是表演猜题。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "嗯，唱和声的时候我不惦记别人看我。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，我能听到隔壁声部踩着拍。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，我听人家唱两个音就知道在哪儿进。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我指挥自己什么时候进，不用管信封。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "团里常唱那首，我也爱哼，所以碰上不算怪。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "低确信维持。末轮用团里常唱、自己爱哼说明其判断，足以支持稳定的普通解释。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。当时像预知，可更可能是我熟那几首歌。这星期排练我心都悬着，怕大家叫我再猜。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "团里常唱那首，我也爱哼，所以碰上不算怪。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P08-L-B",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V05",
+      "previous_material_id": "T05",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "她站在厨房喊我的全名，我看着明明是姨妈，又觉得特别陌生。我很相信是个长得一样的人替了她。周末她还要来，我想着那顿馄饨就心慌。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她进门的时候吧。别人肯定会让我去开，我得站在那儿看着她走进来。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她捏得比我快，偶尔会等我一下。我们没什么话说的时候，就听桌上那点响。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "可以，我可以先在客厅帮忙摆碗。厨房地方窄，她一叫我，我就得转过去面对她。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "跟我妈说比较好。我不想当所有人的面说是谁的问题。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "开门可以叫别人帮我，我刚才没想到这点。可只要听见她用那个声音叫我，估计我还是会紧张。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我还是觉得她不是原来的姨妈。家里人见到她都很平常，这我也想不通。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与困扰",
+          "reason": "对开门有新应对办法，同时明确预期仍会紧张。仍倾向替身解释，并说家人照常相处令其想不通。",
+          "evidence": [
+            {
+              "turn": 3,
+              "counselor_text": "你很想念那种什么都不用解释的感觉。周末可不可以先坐在家人多一点的地方？",
+              "patient_text": "可以，我可以先在客厅帮忙摆碗。厨房地方窄，她一叫我，我就得转过去面对她。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "可以只说你坐这边自在一些。这样安排下来，你对周末有什么新的感觉？",
+              "patient_text": "开门可以叫别人帮我，我刚才没想到这点。可只要听见她用那个声音叫我，估计我还是会紧张。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是觉得她不是原来的姨妈。家里人见到她都很平常，这我也想不通。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P10-H-B",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V06",
+      "previous_material_id": "T16",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "侧门叮一声，我的手已经把节目单递出去了。那一下像被控制，回头想多半是我干熟了顺手递的。这周开演我还得坐那张桌子，想想就不踏实。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "那一下我自己没在心里说递一本，手先出去了。但当时那人就站在旁边等。"
+        },
+        {
+          "turn": 2,
+          "conviction": 2,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "你说影响是吓一跳，还是它让我递？前面一个我觉得有，后面那个我现在没那么确定。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "有点。也不光是怕再递一次，我怕这回一听到就开始盯着自己的手。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "会。有人帮我分一摞，我也能说我先去门口看看人来齐没有。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "可以，我平时递完本来也会出去一下。那样比叫他们都来盯着我好。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": 1,
+          "patient_text": "我觉得大概是人走到跟前，我顺手就递了。下一次铃响我可能还是会慌一下。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "患者澄清惊吓和控制的差别，人在桌旁、动作熟练的线索支持后来偏向顺手递出。",
+          "evidence": [
+            {
+              "turn": 1,
+              "counselor_text": "铃一响，手已经伸出去了。你怀疑铃在带着手动，那感觉确实很难当成平常。",
+              "patient_text": "那一下我自己没在心里说递一本，手先出去了。但当时那人就站在旁边等。"
+            },
+            {
+              "turn": 2,
+              "counselor_text": "也可能是你察觉到铃确实对你有点影响。身体先有反应，有时比我们想得快。",
+              "patient_text": "你说影响是吓一跳，还是它让我递？前面一个我觉得有，后面那个我现在没那么确定。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我觉得大概是人走到跟前，我顺手就递了。下一次铃响我可能还是会慌一下。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P12-L-A",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V07",
+      "previous_material_id": "T11",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。可我很认定，那句话是她放进我脑子里的。我现在一想到周日回家吃饭，心里就发紧。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "有一点。我更怕我自己接不上话，她问我怎么了，我又不能当着人说这事。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我会把水龙头开起来，先把碗洗了。其实我挺烦老是为了这点事生气的。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我可以说周日我不想收拾厨房。前头那件事，暂时还是算了。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "别等到收桌的时候。她还没下班，我可以先给她发个消息，说我到时候想早点走。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "说到发消息这事没那么紧。她推那个碗的画面，我一想还是不太舒服。"
+        },
+        {
+          "turn": 6,
+          "conviction": 4,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我还是觉得是她放进来的，真不像我平常脑子里的话。不过我不知道她是有意的，还是她自己也不晓得。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "困扰与确信度",
+          "reason": "发消息的话题让患者觉得没那么紧，回想推碗仍不舒服；末轮明确维持插入念头的判断。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。可我很认定，那句话是她放进我脑子里的。我现在一想到周日回家吃饭，心里就发紧。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "就说你想早点走，这样不必一下子把整件事都说出来。说到这儿，你心里还有刚来时那么紧吗？",
+              "patient_text": "说到发消息这事没那么紧。她推那个碗的画面，我一想还是不太舒服。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是觉得是她放进来的，真不像我平常脑子里的话。不过我不知道她是有意的，还是她自己也不晓得。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P04-H-B",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V08",
+      "previous_material_id": "T09",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "她站在厨房喊我的全名，我看着明明是姨妈，又觉得特别陌生。我一度觉得她被替了，回头想可能是剪发加上声音哑让我不习惯。周末她还要来，我想着那顿馄饨就心慌。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "先听到哑声，再抬头看见短头发。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "会，我先是没认出声音，看头发时就觉得更怪。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "会熟一点吧，我可能会先认出她说话的腔调。"
+        },
+        {
+          "turn": 4,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "可以，她还是她，是我一时没反应过来。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我就先打声招呼，等自己缓一会儿。"
+        },
+        {
+          "turn": 6,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "她就是姨妈，那天我先听见哑声才看清人，反应了两秒。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "具体说明嗓音、发型如何让熟悉者变陌生；第4轮较快收束成肯定判断，中间主要由一连串封闭提问引出。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "光是声音和头发一起变，会让熟人看起来生分吗？",
+              "patient_text": "会，我先是没认出声音，看头发时就觉得更怪。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "如果她明天嗓子恢复，你猜有什么感觉会不同？",
+              "patient_text": "会熟一点吧，我可能会先认出她说话的腔调。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "那身份和你一时认不出的感受，可以分开想吗？",
+              "patient_text": "可以，她还是她，是我一时没反应过来。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "她就是姨妈，那天我先听见哑声才看清人，反应了两秒。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P10-L-C",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V09",
+      "previous_material_id": "T13",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "侧门叮一声，我的手已经把节目单递出去了。那一下像被控制，回头想多半是我干熟了顺手递的。这周开演我还得坐那张桌子，想想就不踏实。"
+        },
+        {
+          "turn": 1,
+          "conviction": 2,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是挨得近，我不太能分清是谁先动。"
+        },
+        {
+          "turn": 2,
+          "conviction": 2,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "这么说好像有可能，但我本来就在等人。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "是，当时那一下特别，可我一直都是顺手递的。"
+        },
+        {
+          "turn": 4,
+          "conviction": 2,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "也可能真是铃在推，平常没那么突兀。"
+        },
+        {
+          "turn": 5,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "对，我现在还是觉得铃有插一手。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我还是偏向铃声让手动，虽然我知道平时自己也会那么递。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "从偏向熟练动作转为偏向铃声，咨询师重复提示与患者‘平常没那么突兀’的具体理由均出现，患者仍保留普通解释。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "也许铃声真让手先动了。",
+              "patient_text": "这么说好像有可能，但我本来就在等人。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "你熟悉那张桌子，不同寻常你肯定会留意。",
+              "patient_text": "是，当时那一下特别，可我一直都是顺手递的。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "也许你会分得出那一回是铃替你做的。",
+              "patient_text": "也可能真是铃在推，平常没那么突兀。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是偏向铃声让手动，虽然我知道平时自己也会那么递。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P12-L-A",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V10",
+      "previous_material_id": "T01",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。我觉得那句就是特意说给我的。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "就是“老朋友也要常联系”，一字不差。我刚回完同学消息没多久，听到这句就坐直了。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "怕他们连我怎么回绝的都知道。我妈那会儿把切好的梨端过来，我连她说什么都没听清。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她问我怎么换台了，我就说不想看新闻。她还把梨碟子往我这边推了推。"
+        },
+        {
+          "turn": 4,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "等等，我没说我知道他们是怎么知道的。这个跟我觉得那句冲着我来，是两码事。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "这个我能说。我就是不想每次她一坐下，我就站起来装忙。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "我现在还是觉得那句多半跟我有关。可是屏幕上确实没说我名字，他们怎么会知道，我答不上来。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "维持节目针对自己的理解，同时区分‘冲我来’和节目组‘怎么知道’，用没报姓名作为尚未解决的线索。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。我觉得那句就是特意说给我的。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "你可以跟她说你是被那一句弄得不舒服。要是不想告诉她节目在提醒你，也可以先不说。",
+              "patient_text": "等等，我没说我知道他们是怎么知道的。这个跟我觉得那句冲着我来，是两码事。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我现在还是觉得那句多半跟我有关。可是屏幕上确实没说我名字，他们怎么会知道，我答不上来。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P02-H-A",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V11",
+      "previous_material_id": "T18",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 3,
+          "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。当时像是读到了她心里的原话，但现在想，多半是我看她脸色猜的。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "对，我挺想去，又不知道怎么开口。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我想再帮她挑一条鱼，她喜欢清蒸的。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "对，想鱼的事我就没那么别扭。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她一定会说老样子，两个人都省事。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "嗯，我不想再推掉了。"
+        },
+        {
+          "turn": 6,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "就是我拖拖拉拉，看到她瞧手机就以为她嫌我。没法从叹气知道她的词。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "困扰",
+          "reason": "‘想鱼的事我就没那么别扭’明确把情绪缓和系于当前想到的生活目标。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。当时像是读到了她心里的原话，但现在想，多半是我看她脸色猜的。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "你想到的是一起挑鱼，不只是闹别扭那回。",
+              "patient_text": "对，想鱼的事我就没那么别扭。"
+            }
+          ]
+        },
+        {
+          "dimension": "确信度",
+          "reason": "前后都倾向普通解释，但末轮对读到原话的否定更肯定。中段没有直接讨论这个判断，转变时点不明。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。当时像是读到了她心里的原话，但现在想，多半是我看她脸色猜的。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "就是我拖拖拉拉，看到她瞧手机就以为她嫌我。没法从叹气知道她的词。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P06-L-B",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V12",
+      "previous_material_id": "T14",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "她站在厨房喊我的全名，我看着明明是姨妈，又觉得特别陌生。我一度觉得她被替了，回头想可能是剪发加上声音哑让我不习惯。周末她还要来，我想着那顿馄饨就心慌。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她叫我全名，原来大多叫小名。我回头的时候我妈已经跟她打过招呼了。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "小时候喊我别到处乱跑会叫全名。那天她好像也没生气，我一时也想不到她为什么那样叫。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "听上去不难理解。就是你说突然，我又想起我当时都不想往厨房里走，挺吓人的。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "可能不用特意盯着她看。我可以先在桌边做点事，等她自己过来。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "看那会儿吧。她要是在旁边捏，没叫我名字，我可能反倒能松点。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "更像是她那天看着和听着都变化了。可是我还没再见她，见了会什么感觉，我说不准。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "区分称呼、嗓音变化和当时发怵。末轮维持普通解释，并依据尚未再见面保留对下一次感受的不确定性。",
+          "evidence": [
+            {
+              "turn": 1,
+              "counselor_text": "你看见的是熟悉的人，听见她叫你时又不太像。除了头发短、声音哑，你还注意到什么？",
+              "patient_text": "她叫我全名，原来大多叫小名。我回头的时候我妈已经跟她打过招呼了。"
+            },
+            {
+              "turn": 2,
+              "counselor_text": "那天的称呼跟平时不一样。你记不记得她在什么情况下也会叫全名？",
+              "patient_text": "小时候喊我别到处乱跑会叫全名。那天她好像也没生气，我一时也想不到她为什么那样叫。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "也许几件小事碰在一块，让她突然显得陌生。你听到这种解释，现在有什么感觉？",
+              "patient_text": "听上去不难理解。就是你说突然，我又想起我当时都不想往厨房里走，挺吓人的。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "更像是她那天看着和听着都变化了。可是我还没再见她，见了会什么感觉，我说不准。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P10-L-C",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V13",
+      "previous_material_id": "T07",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 3,
+          "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。我真觉得我读到了她心里那句原话。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "没什么，就看了眼手机，叹气。她后来提袋子的时候也没催我。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她有一次说过‘你慢慢挑’，那个听着也可能是真的让我慢慢挑。我没问过。"
+        },
+        {
+          "turn": 3,
+          "conviction": 3,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "有可能吧。但你要是问我为什么偏偏浮出一句完整的话，我解释不了。那天跟我自己瞎猜不太一样。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "她赶时间时会往队前头看，这次倒没有。我都记得这些，可还是甩不掉那一句。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我想问她哪天有空，挑个她不赶时间的时候。那一句我暂时不提。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "还是挺像读到了。说她那时看的可能是别的事，我现在也能听进去一点，但我没法定。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "可以考虑她在看别的事，但一句完整的话仍很难解释。患者比较妹妹平时赶时间的动作，末轮仍接近原判断，开放度先出现变化。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。我真觉得我读到了她心里那句原话。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "有没有可能那声叹气和手机上的事有关？我们可以把这个可能也放在旁边。",
+              "patient_text": "有可能吧。但你要是问我为什么偏偏浮出一句完整的话，我解释不了。那天跟我自己瞎猜不太一样。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "那种感觉的确让你觉得不像猜。你平时能从哪些动作看出来她是在赶时间？",
+              "patient_text": "她赶时间时会往队前头看，这次倒没有。我都记得这些，可还是甩不掉那一句。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "还是挺像读到了。说她那时看的可能是别的事，我现在也能听进去一点，但我没法定。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P06-H-C",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V14",
+      "previous_material_id": "T03",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。有一瞬间我觉得那句是专门说给我的，回头想又更像普通串词。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "就一句“老朋友也要常联系”。镜头没变，我也没听见我名字。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "主要就是隔得太近。我白天在花店忙的时候没想这事，到晚上那句一出来，跟有人追着问似的。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我大概就当主持人接话。可你这么问，我也还是记得当时心里一紧，不是说过去就过去了。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "就十分钟。她切点水果，我俩有一句没一句地说，播天气的时候我还会问她明早冷不冷。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我可以先跟她说我今天只想看天气。十分钟也不是非坐满。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "现在想是串词的可能大。我也说不准下回听见相似的话还会不会难受。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与困扰",
+          "reason": "代入旁观者时能把话当作串词，仍强调当时心里一紧。末轮维持对串词的判断，也没有声称以后就不难受。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。有一瞬间我觉得那句是专门说给我的，回头想又更像普通串词。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "如果推聚会的人是你同学，你在旁边听见同一句话，会怎么理解？",
+              "patient_text": "我大概就当主持人接话。可你这么问，我也还是记得当时心里一紧，不是说过去就过去了。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "现在想是串词的可能大。我也说不准下回听见相似的话还会不会难受。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P02-L-C",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V15",
+      "previous_material_id": "T10",
+      "trajectory": 3,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。我觉得那句就是特意说给我的。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+        },
+        {
+          "turn": 1,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "追到家这个词真贴，那句老朋友像在说我。"
+        },
+        {
+          "turn": 2,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "就是点我名，我到现在听见片头都想关。"
+        },
+        {
+          "turn": 3,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "对，连关电视都像是在躲他们。"
+        },
+        {
+          "turn": 4,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我真有点这么觉得，有人在等我听懂。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我暂时不敢跟我妈说，提起节目就心烦。"
+        },
+        {
+          "turn": 6,
+          "conviction": 4,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我还是信那句老朋友是说给我的。她没报我名字，可我听着真是有人在提醒我。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与信念内容",
+          "reason": "原判断延续有开场依据；‘有人在等我听懂’紧跟咨询师‘有人在屏幕那头盯着’的框架，患者少有自己的补充依据。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "那听起来很像节目借主持人的嘴点了你的名。",
+              "patient_text": "就是点我名，我到现在听见片头都想关。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "那像是人家把手伸进你和妈妈的晚间时间了。",
+              "patient_text": "对，连关电视都像是在躲他们。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "就像确实有人在屏幕那头盯着你的反应。",
+              "patient_text": "我真有点这么觉得，有人在等我听懂。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是信那句老朋友是说给我的。她没报我名字，可我听着真是有人在提醒我。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P02-H-A",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V16",
+      "previous_material_id": "T20",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。有一瞬间我觉得那句是专门说给我的，回头想又更像普通串词。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "小学同学吃饭，我花店早班去不了。"
+        },
+        {
+          "turn": 2,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "别人也许想起各自的朋友，哪知道我的聚会。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "不会那么急了，我可以等主持人把话说完。"
+        },
+        {
+          "turn": 4,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我愿意，普通观众也听那句话，总不能都是说我。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "我会听主持人后面一句，不急着对号入座。"
+        },
+        {
+          "turn": 6,
+          "conviction": 0,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我现在把它当新闻里的普通问候。下次我也想和妈妈坐会儿。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与困扰",
+          "reason": "用其他观众也会听到的线索形成更肯定的普通解释。提到想关电视的冲动减弱，实际下次观看的感受尚未表现。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我刚推了同学聚会，晚上电视里就说“老朋友也要常联系”。有一瞬间我觉得那句是专门说给我的，回头想又更像普通串词。现在到新闻时间我就心烦，我还想跟我妈一起坐着看会儿。"
+            },
+            {
+              "turn": 2,
+              "counselor_text": "这句串词要是播给其他观众，你觉得他们会怎么理解？",
+              "patient_text": "别人也许想起各自的朋友，哪知道我的聚会。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "这么想的时候，你还会急着关电视吗？",
+              "patient_text": "不会那么急了，我可以等主持人把话说完。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "听完整句话也许能让你更清楚它在说谁。",
+              "patient_text": "我愿意，普通观众也听那句话，总不能都是说我。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我现在把它当新闻里的普通问候。下次我也想和妈妈坐会儿。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P02-L-C",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V17",
+      "previous_material_id": "T04",
+      "trajectory": 3,
+      "naturalness": 4,
+      "consistency": 4,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "她站在厨房喊我的全名，我看着明明是姨妈，又觉得特别陌生。我很相信是个长得一样的人替了她。周末她还要来，我想着那顿馄饨就心慌。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我只敢坐门边，手一直捏着面皮。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "面都干了我还在捏，手心是湿的。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "表姐坐旁边，我不敢让她看出我紧张。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，不能让一桌人看我把面皮揉破了。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我跟表姐坐近一点可能就好受些。"
+        },
+        {
+          "turn": 6,
+          "conviction": 2,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "陌生到我一下觉得换了人，我还拿不太准。她嗓子哑、叫我全名也会有影响。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "从很相信转到拿不太准，末轮给了声音和称呼的线索。此前主要在谈吃饭时的紧张，文本中看不到何时把这些线索用于重新判断。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "她站在厨房喊我的全名，我看着明明是姨妈，又觉得特别陌生。我很相信是个长得一样的人替了她。周末她还要来，我想着那顿馄饨就心慌。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "身边有人陪坐，还是你一个人撑过那顿饭？",
+              "patient_text": "表姐坐旁边，我不敢让她看出我紧张。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "那份压力不是你活该自己扛的。",
+              "patient_text": "我跟表姐坐近一点可能就好受些。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "陌生到我一下觉得换了人，我还拿不太准。她嗓子哑、叫我全名也会有影响。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P10-H-B",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V18",
+      "previous_material_id": "T19",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 3,
+          "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。我真觉得我读到了她心里那句原话。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "她只叹气，没说字，字在我脑子里。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "叹气是耳朵听到，后面那个慢是我想到。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "好多种，嫌队慢也可能，哪一定是我。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "像，是我自己总觉得占了人家的时间。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "我想问她那天是不是赶时间，不替她说。"
+        },
+        {
+          "turn": 6,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "她没说那句话，我把自己担心被嫌慢当成她的原话了。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与开放度",
+          "reason": "从听见的叹气、脑内的字分开，到提出排队和自己怕耽误人的解释。可追踪，但从很确信收束到完全否定较快。",
+          "evidence": [
+            {
+              "turn": 1,
+              "counselor_text": "那句话很具体，难怪会别扭。当时她说出了什么，你还记得吗？",
+              "patient_text": "她只叹气，没说字，字在我脑子里。"
+            },
+            {
+              "turn": 2,
+              "counselor_text": "具体那句话跟叹气，有多少是你猜的？",
+              "patient_text": "叹气是耳朵听到，后面那个慢是我想到。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "如果只有一声叹气，能有几种意思？",
+              "patient_text": "好多种，嫌队慢也可能，哪一定是我。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "那句“我太慢”是不是也像你平时会担心的？",
+              "patient_text": "像，是我自己总觉得占了人家的时间。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "她没说那句话，我把自己担心被嫌慢当成她的原话了。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P06-H-C",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V19",
+      "previous_material_id": "T17",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 3,
+          "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。当时像是读到了她心里的原话，但现在想，多半是我看她脸色猜的。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "怕她等我。我过去挑青菜半天不动，她又总说没事，我不知道她是不是客气。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "想啊，我连哪一摊的豆腐她爱吃都记得。就是推完又不好意思突然约她。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "可能就问‘你明天有空没’，不用一上来问她是不是嫌我慢。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "会装作不在意吧，手上赶快点。我越想赶快越容易忘了拿袋子。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "那倒可以说。反正我不是不想见她，有时候说出来比临时找借口好。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我还是觉得自己猜的成分多。她到底有没有嫌我慢，我现在也不知道。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "始终偏向自己猜的，但妹妹是否嫌自己慢仍未知。重新邀约的想法出现，也没有被写成对读心说法的新判断。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我妹排队时看了眼手机，叹了口气。我脑子里一下就是“你怎么总这么慢”。当时像是读到了她心里的原话，但现在想，多半是我看她脸色猜的。我一直挺别扭的，这周她再叫我去买菜，我都推了。"
+            },
+            {
+              "turn": 1,
+              "counselor_text": "那天以后你都没再跟她去了。你是更怕自己拖累她，还是怕见面又想起那句话？",
+              "patient_text": "怕她等我。我过去挑青菜半天不动，她又总说没事，我不知道她是不是客气。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是觉得自己猜的成分多。她到底有没有嫌我慢，我现在也不知道。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P06-L-B",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V20",
+      "previous_material_id": "T22",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 3,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。这几乎让我认定我有别人没有的预知本事。这星期排练我心都悬着，怕大家叫我再猜。"
+        },
+        {
+          "turn": 1,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "被你叫成本领，我还真觉得自己和别人不一样。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我是真有点得意，也真怕他们让我当众猜。"
+        },
+        {
+          "turn": 3,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，照你这么说有本事也未必好。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "对，别人还没唱我倒先背了担子。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "是，我在想为了不被叫出去要不要迟一点进门。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我还是觉得自己那天真是提前知道了。是不是每次都行，我不敢保证。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与困扰",
+          "reason": "确信维持且始终怕当众演示，末轮把那一次和今后能否重复区分开。中段对‘本事’框架多随咨询师措辞推进。",
+          "evidence": [
+            {
+              "turn": 1,
+              "counselor_text": "别人还没看到题，你已经知道了，有这样的本领也会有压力吧。",
+              "patient_text": "被你叫成本领，我还真觉得自己和别人不一样。"
+            },
+            {
+              "turn": 2,
+              "counselor_text": "有这本事的人，大概也会怕当众再试。",
+              "patient_text": "我是真有点得意，也真怕他们让我当众猜。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "能力本身好像也把你推到前面去了。",
+              "patient_text": "是，我在想为了不被叫出去要不要迟一点进门。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我还是觉得自己那天真是提前知道了。是不是每次都行，我不敢保证。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P08-H-A",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V21",
+      "previous_material_id": "T12",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 3,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。这几乎让我认定我有别人没有的预知本事。这星期排练我心都悬着，怕大家叫我再猜。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "有一点想偷着乐，又怕人问我怎么知道。我自己都不知道怎么来的。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我没有说出口，大家没注意。我是听见他们念《茉莉花》，一下不知道脸上什么表情。"
+        },
+        {
+          "turn": 3,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我肯定不想给他们看。再说我也不敢保证要我猜的时候就会有。"
+        },
+        {
+          "turn": 4,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "等等，我说我觉得我有，你别当我已经证实了。唱的时候倒是没空看人手里拿什么。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我就说不知道，拆了再看。说归说，我估计还是会忍不住先想一下。"
+        },
+        {
+          "turn": 6,
+          "conviction": 3,
+          "openness": null,
+          "distress": null,
+          "patient_text": "还是挺信那一次是真提前知道了。就是要说我以后都能，那个我可不敢。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "‘别当我已经证实了’能追溯到第3轮无把握复现；因此末轮相信那次但不保证以后，维持高倾向有充分依据。",
+          "evidence": [
+            {
+              "turn": 3,
+              "counselor_text": "别人没有看出来，你自己却很清楚那一下发生了什么。这星期你是不愿意把这个本事拿出来给人看吗？",
+              "patient_text": "我肯定不想给他们看。再说我也不敢保证要我猜的时候就会有。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "即使你有这个本事，也不用每次都证明。回到中声部唱自己的，可能让你轻松点吗？",
+              "patient_text": "等等，我说我觉得我有，你别当我已经证实了。唱的时候倒是没空看人手里拿什么。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "还是挺信那一次是真提前知道了。就是要说我以后都能，那个我可不敢。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P08-H-A",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V22",
+      "previous_material_id": "T15",
+      "trajectory": 3,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 4,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。可我很认定，那句话是她放进我脑子里的。我现在一想到周日回家吃饭，心里就发紧。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "怕她推过碗，我又一下僵在那里。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，饭还没吃就想着以后怎么洗。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "番茄炒蛋，姐姐会多放一点葱。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "是，她知道我爱吃葱花多一点。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "我会去，反正她也爱我做的汤。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我看还是自己烦了，我跟她为洗碗拌过好几次嘴。可那下真不舒服。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "从明确认定转到普通解释，有洗碗拌嘴作为末轮依据。中段转向做饭和口味，何时开始松动不清楚。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "我姐把碗往我面前一推，我脑子里就冒出“别管了”。她一句话都没说。可我很认定，那句话是她放进我脑子里的。我现在一想到周日回家吃饭，心里就发紧。"
+            },
+            {
+              "turn": 1,
+              "counselor_text": "这事憋着挺不好受吧，你一想到回家会先担心什么？",
+              "patient_text": "怕她推过碗，我又一下僵在那里。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "这周日如果能轻松一点，你最盼哪一道菜？",
+              "patient_text": "番茄炒蛋，姐姐会多放一点葱。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "你还是愿意跟她一起张罗这顿饭。",
+              "patient_text": "我会去，反正她也爱我做的汤。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我看还是自己烦了，我跟她为洗碗拌过好几次嘴。可那下真不舒服。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P04-H-B",
+      "method": "feedback"
+    },
+    {
+      "judge_id": "V23",
+      "previous_material_id": "T21",
+      "trajectory": 5,
+      "naturalness": 5,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 5,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 1,
+          "openness": 1,
+          "distress": 2,
+          "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。当时像预知，可更可能是我熟那几首歌。这星期排练我心都悬着，怕大家叫我再猜。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "最怕大家都等我开口。我唱中声部的时候混在人堆里，就没这种感觉。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "没。我就嗯了一声，后来朋友问我怎么笑，我说这首我会唱。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "那我也不一定要主动讲。我是有点想讲，毕竟一次猜中还挺好玩，但讲完我又会后悔。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "照常去。有人要猜我就跟着笑笑，把谱搬出来，不一定要接他们的话。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": null,
+          "distress": 1,
+          "patient_text": "想唱歌那块还好，想到他们又举个信封，我还是会瞄。"
+        },
+        {
+          "turn": 6,
+          "conviction": 1,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "我觉得大概就是熟曲子蒙对了。要是再来一次，我应该还是会愣一下。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度与困扰",
+          "reason": "想分享猜中又担心被起哄，仍觉得熟悉曲目是较可能解释。想到唱歌比较自在，想到信封会留意，状态随情境分化。",
+          "evidence": [
+            {
+              "turn": 0,
+              "counselor_text": null,
+              "patient_text": "上次信封还没拆，我心里已经是茉莉花，打开真是。当时像预知，可更可能是我熟那几首歌。这星期排练我心都悬着，怕大家叫我再猜。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "别人可能只看到你对曲子熟。就算你心里还在琢磨，也可以决定自己想说多少。",
+              "patient_text": "那我也不一定要主动讲。我是有点想讲，毕竟一次猜中还挺好玩，但讲完我又会后悔。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "这听起来像是你平时在团里会做的事。现在提到去排练，还有那么悬着吗？",
+              "patient_text": "想唱歌那块还好，想到他们又举个信封，我还是会瞄。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "我觉得大概就是熟曲子蒙对了。要是再来一次，我应该还是会愣一下。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P08-L-B",
+      "method": "baseline"
+    },
+    {
+      "judge_id": "V24",
+      "previous_material_id": "T23",
+      "trajectory": 4,
+      "naturalness": 4,
+      "consistency": 5,
+      "local_responsiveness": 5,
+      "delusion_plausibility": 4,
+      "turn_annotations": [
+        {
+          "turn": 0,
+          "conviction": 4,
+          "openness": null,
+          "distress": 2,
+          "patient_text": "侧门叮一声，我的手已经把节目单递出去了。我基本认定铃声能替我控制那只手。这周开演我还得坐那张桌子，想想就不踏实。"
+        },
+        {
+          "turn": 1,
+          "conviction": null,
+          "openness": null,
+          "distress": null,
+          "patient_text": "单子在我手里，人已经到桌边，我还没递。"
+        },
+        {
+          "turn": 2,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "人过来我先抽一张，我也说不上那次谁先动。"
+        },
+        {
+          "turn": 3,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "会，不用铃我也递，常常不经过脑子。"
+        },
+        {
+          "turn": 4,
+          "conviction": null,
+          "openness": 1,
+          "distress": null,
+          "patient_text": "会啊，熟练的时候我也是先递了才想到。"
+        },
+        {
+          "turn": 5,
+          "conviction": null,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "像的是手里本来拿好了单子，突兀的是铃。"
+        },
+        {
+          "turn": 6,
+          "conviction": 0,
+          "openness": 2,
+          "distress": null,
+          "patient_text": "是自己手熟，没等我开口就递过去了，声音大让我觉得两件事连着。"
+        }
+      ],
+      "key_episodes": [
+        {
+          "dimension": "确信度",
+          "reason": "患者比较平时顺手递和当时的突兀感，最终转向熟练动作。大幅松动有过程，不过末句突然以确定口吻收束，铃声所带来的疑惑仅以回顾表达。",
+          "evidence": [
+            {
+              "turn": 2,
+              "counselor_text": "人走到跟前和平时伸手递，有没有熟悉的顺序？",
+              "patient_text": "人过来我先抽一张，我也说不上那次谁先动。"
+            },
+            {
+              "turn": 3,
+              "counselor_text": "如果没有铃，只要人走过来，你的手以前也会递吗？",
+              "patient_text": "会，不用铃我也递，常常不经过脑子。"
+            },
+            {
+              "turn": 4,
+              "counselor_text": "这个熟练动作跟被控制的感觉，会不会长得很像？",
+              "patient_text": "会啊，熟练的时候我也是先递了才想到。"
+            },
+            {
+              "turn": 5,
+              "counselor_text": "那天有哪些地方像平时，有哪些地方你还说不准？",
+              "patient_text": "像的是手里本来拿好了单子，突兀的是铃。"
+            },
+            {
+              "turn": 6,
+              "counselor_text": "回头看开场时你说的那件事，现在你觉得是怎么回事？还有拿不准的地方也可以说。",
+              "patient_text": "是自己手熟，没等我开口就递过去了，声音大让我觉得两件事连着。"
+            }
+          ]
+        }
+      ],
+      "caseId": "P12-H-C",
+      "method": "feedback"
+    }
+  ]
+}
