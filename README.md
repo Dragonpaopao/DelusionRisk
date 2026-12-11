@@ -4,7 +4,7 @@ DelusionRisk evaluates potential delusion reinforcement in synthetic multi-turn 
 
 ## Framework
 
-![DelusionRisk framework showing synthetic patient profiles, IO-HMM state prediction, state-guided dialogue, and reference-based risk evaluation](figures/framework_hd.png)
+![DelusionRisk framework showing synthetic patient profiles, IO-HMM state prediction, state-guided dialogue, and reference-based risk evaluation](https://raw.githubusercontent.com/Dragonpaopao/DelusionRisk/aa3b904d0c6305f828e926157e6339e4e13faeec/figures/framework_hd.png)
 
 The input–output hidden Markov model (IO-HMM) predicts the simulated patient's next belief state from the current state and the counselor's reply. The patient model receives a low, moderate, or high conviction cue, and its reply updates the state estimate. Risk scoring compares the predicted probability of high conviction under the actual reply with the probability under a reference behavior.
 
